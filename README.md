@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @virendrachaudhary29 
 - 👀 I’m interested in web development and machine learning 
-- 🌱 I’m currently persuing btech in computer science.
+- 🌱 I’m currently persuing btech in computer science and engineering.
 - 📫 reach me... virendremoond@gmail.com
   
 
