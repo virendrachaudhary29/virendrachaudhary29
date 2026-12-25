@@ -12,7 +12,7 @@ I'm currently exploring full-time software engineering opportunities in India.
 
 | Project | What I built | Stack |
 | --- | --- | --- |
-| [OurLocals](https://www.ourlocals.in/) | A live community directory for discovering local places and sharing their stories, with an interactive map and searchable listings. | React · Firebase · Firestore |
+| [OurLocals](https://www.ourlocals.in/) | A live community directory for discovering local places and sharing their stories, with an interactive map and searchable listings. | JavaScript · Leaflet · Firebase · Express |
 | [CodeLens AI](https://github.com/virendrachaudhary29/rag_code_explainer) | A retrieval-augmented code explainer that imports public GitHub repositories, indexes code and answers questions using retrieved context. | Python · Django REST Framework · React · ChromaDB · Docker |
 | [Pollster](https://github.com/virendrachaudhary29/pollster) | A Django voting application exploring authentication, relational models and vote integrity. | Django · Python |
 | [Studio91](https://github.com/virendrachaudhary29/studio91) | A collaborative digital product studio website with responsive React interfaces. | React · Framer Motion |
