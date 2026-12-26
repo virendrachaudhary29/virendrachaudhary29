@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="488" viewBox="0 0 820 488" role="img" aria-labelledby="title desc">
+<title id="title">Public engineering activity dashboard</title>
+<desc id="desc">30 attributed commits over 12 calendar months, 12 active UTC dates, 14 original public project repositories. Primary repository languages: Jupyter Notebook: 5, Python: 4, HTML: 2, JavaScript: 2.</desc>
+<rect x="1" y="1" width="818" height="486" rx="17" fill="#0D1420" stroke="#314153"/>
+<style>text{font-family: "Segoe UI",Arial,sans-serif;fill:#DAE4F0}.mono{font-family:ui-monospace, "SFMono-Regular",Consolas,monospace;font-size:11px;letter-spacing:1px;fill:#83A1B8}.label{font-size:11px;fill:#A4B5C6}.value{font-family:ui-monospace,Consolas,monospace;font-size:29px;font-weight:700;fill:#E8F2FA}.section{font-size:16px;font-weight:600}.small{font-size:10px;fill:#92A6B9}</style>
+<circle cx="26" cy="28" r="4" fill="#63E6BE"/><text x="38" y="32" class="mono">PUBLIC GITHUB / ENGINEERING TELEMETRY</text>
+<text x="792" y="32" text-anchor="end" class="small">SNAPSHOT • 26 DEC 2026</text>
+<rect x="24" y="49" width="246" height="82" rx="10" fill="#162233" stroke="#2D3E50"/>
+<text x="40" y="85" class="value">30</text>
+<text x="40" y="112" class="label">Attributed commits</text>
+<rect x="287" y="49" width="246" height="82" rx="10" fill="#162233" stroke="#2D3E50"/>
+<text x="303" y="85" class="value">12</text>
+<text x="303" y="112" class="label">Active days (UTC)</text>
+<rect x="550" y="49" width="246" height="82" rx="10" fill="#162233" stroke="#2D3E50"/>
+<text x="566" y="85" class="value">14</text>
+<text x="566" y="112" class="label">Public project repos</text>
+<rect x="24" y="148" width="772" height="198" rx="10" fill="#121D2A" stroke="#2D3E50"/>
+<text x="41" y="174" class="section">Monthly commit activity</text>
+<text x="779" y="174" text-anchor="end" class="small">Last 12 calendar months • current month partial</text>
+<line x1="57" y1="304.0" x2="778" y2="304.0" stroke="#2D3E50" stroke-dasharray="3 4"/>
+<text x="49" y="307.0" text-anchor="end" class="small">0</text>
+<line x1="57" y1="276.0" x2="778" y2="276.0" stroke="#2D3E50" stroke-dasharray="3 4"/>
+<text x="49" y="279.0" text-anchor="end" class="small">3</text>
+<line x1="57" y1="248.0" x2="778" y2="248.0" stroke="#2D3E50" stroke-dasharray="3 4"/>
+<text x="49" y="251.0" text-anchor="end" class="small">6</text>
+<line x1="57" y1="220.0" x2="778" y2="220.0" stroke="#2D3E50" stroke-dasharray="3 4"/>
+<text x="49" y="223.0" text-anchor="end" class="small">9</text>
+<line x1="57" y1="192.0" x2="778" y2="192.0" stroke="#2D3E50" stroke-dasharray="3 4"/>
+<text x="49" y="195.0" text-anchor="end" class="small">12</text>
+<rect x="66.0" y="285.33" width="34" height="18.67" rx="3" fill="#9AA8FF"><title>January 2026: 2 commits</title></rect>
+<text x="83.0" y="280.33" text-anchor="middle" class="small">2</text>
+<text x="83.0" y="323" text-anchor="middle" class="small">Jan</text>
+<rect x="125.5" y="302" width="34" height="2" rx="1" fill="#354659"><title>February 2026: 0 commits</title></rect>
+<text x="142.5" y="323" text-anchor="middle" class="small">Feb</text>
+<rect x="185.0" y="302" width="34" height="2" rx="1" fill="#354659"><title>March 2026: 0 commits</title></rect>
+<text x="202.0" y="323" text-anchor="middle" class="small">Mar</text>
+<rect x="244.5" y="276.00" width="34" height="28.00" rx="3" fill="#9AA8FF"><title>April 2026: 3 commits</title></rect>
+<text x="261.5" y="271.00" text-anchor="middle" class="small">3</text>
+<text x="261.5" y="323" text-anchor="middle" class="small">Apr</text>
+<rect x="304.0" y="220.00" width="34" height="84.00" rx="3" fill="#9AA8FF"><title>May 2026: 9 commits</title></rect>
+<text x="321.0" y="215.00" text-anchor="middle" class="small">9</text>
+<text x="321.0" y="323" text-anchor="middle" class="small">May</text>
+<rect x="363.5" y="302" width="34" height="2" rx="1" fill="#354659"><title>June 2026: 0 commits</title></rect>
+<text x="380.5" y="323" text-anchor="middle" class="small">Jun</text>
+<rect x="423.0" y="302" width="34" height="2" rx="1" fill="#354659"><title>July 2026: 0 commits</title></rect>
+<text x="440.0" y="323" text-anchor="middle" class="small">Jul</text>
+<rect x="482.5" y="276.00" width="34" height="28.00" rx="3" fill="#9AA8FF"><title>August 2026: 3 commits</title></rect>
+<text x="499.5" y="271.00" text-anchor="middle" class="small">3</text>
+<text x="499.5" y="323" text-anchor="middle" class="small">Aug</text>
+<rect x="542.0" y="285.33" width="34" height="18.67" rx="3" fill="#9AA8FF"><title>September 2026: 2 commits</title></rect>
+<text x="559.0" y="280.33" text-anchor="middle" class="small">2</text>
+<text x="559.0" y="323" text-anchor="middle" class="small">Sep</text>
+<rect x="601.5" y="302" width="34" height="2" rx="1" fill="#354659"><title>October 2026: 0 commits</title></rect>
+<text x="618.5" y="323" text-anchor="middle" class="small">Oct</text>
+<rect x="661.0" y="302" width="34" height="2" rx="1" fill="#354659"><title>November 2026: 0 commits</title></rect>
+<text x="678.0" y="323" text-anchor="middle" class="small">Nov</text>
+<rect x="720.5" y="201.33" width="34" height="102.67" rx="3" fill="#63E6BE"><title>December 2026: 11 commits</title></rect>
+<text x="737.5" y="196.33" text-anchor="middle" class="small">11</text>
+<text x="737.5" y="323" text-anchor="middle" class="small">Dec</text>
+<rect x="24" y="358" width="772" height="93" rx="10" fill="#121D2A" stroke="#2D3E50"/>
+<text x="41" y="382" class="section">Primary language distribution</text>
+<text x="779" y="382" text-anchor="end" class="small">Repository count, not lines of code</text>
+<rect x="42.00" y="394" width="283.08" height="13" rx="2" fill="#63E6BE"><title>Jupyter Notebook: 5</title></rect>
+<rect x="325.08" y="394" width="226.46" height="13" rx="2" fill="#9AA8FF"><title>Python: 4</title></rect>
+<rect x="551.54" y="394" width="113.23" height="13" rx="2" fill="#FFC980"><title>HTML: 2</title></rect>
+<rect x="664.77" y="394" width="113.23" height="13" rx="2" fill="#72B7FF"><title>JavaScript: 2</title></rect>
+<circle cx="46" cy="420" r="4" fill="#63E6BE"/>
+<text x="57" y="423" class="small">Jupyter Notebook  ·  5 (38%)</text>
+<circle cx="294" cy="420" r="4" fill="#9AA8FF"/>
+<text x="305" y="423" class="small">Python  ·  4 (31%)</text>
+<circle cx="542" cy="420" r="4" fill="#FFC980"/>
+<text x="553" y="423" class="small">HTML  ·  2 (15%)</text>
+<circle cx="46" cy="436" r="4" fill="#72B7FF"/>
+<text x="57" y="439" class="small">JavaScript  ·  2 (15%)</text>
+<text x="24" y="474" class="small">Source: GitHub REST • account-attributed default-branch commits • excludes forks, private, archived and profile repo.</text>
+</svg>
