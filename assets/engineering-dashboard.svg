@@ -4,7 +4,7 @@
 <rect x="1" y="1" width="818" height="486" rx="17" fill="#0D1420" stroke="#314153"/>
 <style>text{font-family: "Segoe UI",Arial,sans-serif;fill:#DAE4F0}.mono{font-family:ui-monospace, "SFMono-Regular",Consolas,monospace;font-size:11px;letter-spacing:1px;fill:#83A1B8}.label{font-size:11px;fill:#A4B5C6}.value{font-family:ui-monospace,Consolas,monospace;font-size:29px;font-weight:700;fill:#E8F2FA}.section{font-size:16px;font-weight:600}.small{font-size:10px;fill:#92A6B9}</style>
 <circle cx="26" cy="28" r="4" fill="#63E6BE"/><text x="38" y="32" class="mono">PUBLIC GITHUB / ENGINEERING TELEMETRY</text>
-<text x="792" y="32" text-anchor="end" class="small">SNAPSHOT • 26 DEC 2026</text>
+<text x="792" y="32" text-anchor="end" class="small">SNAPSHOT • 28 DEC 2026</text>
 <rect x="24" y="49" width="246" height="82" rx="10" fill="#162233" stroke="#2D3E50"/>
 <text x="40" y="85" class="value">30</text>
 <text x="40" y="112" class="label">Attributed commits</text>
